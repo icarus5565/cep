@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cep</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <div class="container mt-5">
+        <div class="row justify-content-center">
+            <div class="col-md-6 text-center">
+                <h2 class="mb-4">Busca de cep</h2>
+                
+                <div class="input-group mb-3">
+                    <input type="text" id="campoBusca" class="form-control" placeholder="Digite o número do seu cep...">
+                    <button class="btn btn-danger" type="button" id="btnBuscar">Pesquisar</button>
+                </div>
+
+                <div id="resultado" class="card shadow d-none">
+                    <div class="card-body">
+                        
+                        <h3 id="pokeNome" class="text-capitalize"></h3>
+                        <p class="mb-1"><strong>cep:</strong> <span id="pokecep"></span></p>
+                        <p class="mb-1"><strong>logradouro:</strong> <span id="pokelogradouro"></span></p>
+                        <p class="mb-1"><strong>complemento:</strong> <span id="pokecomplemento"></span></p>
+                        <p class="mb-1"><strong>bairro:</strong> <span id="pokebairro"></span></p>
+                        <p class="mb-1"><strong>localidade:</strong> <span id="pokelocalidade"></span></p>
+                        <p class="mb-1"><strong>uf:</strong> <span id="pokeuf"></span></p>
+                        <p class="mb-1"><strong>estado:</strong> <span id="pokeestado"></span></p>
+                        <p class="mb-1"><strong>regiao:</strong> <span id="pokeregiao"></span></p>
+                        <p class="mb-1"><strong>ibge:</strong> <span id="pokeibge"></span></p>
+                        <p class="mb-1"><strong>gia:</strong> <span id="pokegia"></span></p>
+                        <p class="mb-1"><strong>ddd:</strong> <span id="pokeddd"></span></p>
+                        <p class="mb-1"><strong>siafi:</strong> <span id="pokesiafi"></span></p>
+                    </div>
+                </div>
+
+                <div id="msgErro" class="alert alert-warning mt-3 d-none">
+                    cep não encontrado. Tente novamente!
+                </div>
+            </div>
+        </div>
+    </div>
+
+  
+</body>
+</html>
